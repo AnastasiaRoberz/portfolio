@@ -39,6 +39,7 @@ a {
     user-select: none;
     transition:
         background-color 0.3s ease,
+        border-color 0.3s ease,
         color 0.3s ease,
         transform 0.3s ease;
 
@@ -94,6 +95,7 @@ a {
 
         &:active {
             background-color: map.get($btn-lang, click);
+            border-color: map.get($btn-lang, click);
             color: $secondary;
             font-weight: 600;
         }
@@ -101,6 +103,24 @@ a {
         &.active {
             background-color: map.get($btn-lang, active);
             font-weight: 600;
+        }
+
+        @include tablet {
+            border: none;
+            background: none;
+            padding: 0;
+            font-size: 24px;
+
+            &.active {
+                background: none;
+                color: $primary;
+            }
+
+            &:hover,
+            &:active {
+                background: none;
+                border: none;
+            }
         }
     }
 

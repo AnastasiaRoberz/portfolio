@@ -29,3 +29,79 @@
         transform: translateY(0px) scale(0.96, 1.04);
     }
 }
+
+// =====================================
+//          HEADER MENU
+// =====================================
+@keyframes toCrossTop {
+    0% {
+        transform: translateY(0) rotate(0);
+    }
+    35% {
+        transform: translateY(0) rotate(0);
+    }
+    100% {
+        transform: translateY(2px + 12px) rotate(45deg);
+    }
+}
+
+@keyframes shrinkMiddle {
+    0% {
+        width: 30px;
+        opacity: 1;
+    }
+    35% {
+        width: 10px;
+        opacity: 1;
+    }
+    100% {
+        width: 0;
+        opacity: 0;
+    }
+}
+
+@keyframes toCrossBottom {
+    0% {
+        transform: translateY(0) rotate(0);
+    }
+    35% {
+        transform: translateY(0) rotate(0);
+    }
+    100% {
+        transform: translateY(-(2px + 12px)) rotate(-45deg);
+    }
+}
+
+@keyframes resetTop {
+    0% {
+        transform: translateY(2px + 12px) rotate(45deg);
+    }
+    100% {
+        transform: translateY(0) rotate(0);
+    }
+}
+
+@keyframes resetMiddle {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+    65% {
+        width: 10px;
+        opacity: 1;
+    }
+    100% {
+        width: 30px;
+        opacity: 1;
+    }
+}
+
+@keyframes resetBottom {
+    0% {
+        transform: translateY(-(2px + 12px)) rotate(-45deg);
+    }
+    100% {
+        transform: translateY(0) rotate(0);
+    }
+}
+//

@@ -12,12 +12,13 @@ import { RouterLink } from '@angular/router';
 })
 export class Header {
     translate = inject(TranslateService);
-    responsive = inject(ResponsiveService);
+    responsiveService = inject(ResponsiveService);
     scrollService = inject(ScrollService);
     currentLanguage = 'en';
     isMenuOpen = signal<boolean>(false);
 
-    breakpoint = this.responsive.isMaxWidth(992);
+    breakpoint = this.responsiveService.isMaxWidth(992);
+    sections = ['about', 'skills', 'portfolio', 'contact'];
 
     ngOnInit(): void {
         this.useLanguage(this.currentLanguage);

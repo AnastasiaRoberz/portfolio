@@ -1,27 +1,37 @@
 @use '../../../../../public/assets/styles/' as *;
 
 :host {
-    @include flex-center;
-    width: 100%;
-    height: calcClamp(380, 291);
-    border-top: 4px solid $primary;
-    position: relative;
-    flex-shrink: 0;
-}
-
-.footer-content {
-    @include content-boundary;
-    padding-block: 0;
-    flex-direction: row;
+    display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
+    gap: calcClamp(32, 42, 1024, 769);
 
-    &__logo-wrapper {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
+    height: calcClamp(380, 291);
+    padding-inline: calcClamp(24, 96);
+    border-top: 4px solid $primary;
+    flex-shrink: 0;
+
+    @include responsive(1440, width, min) {
+        padding-inline: calc((100% - $max-width + 192px) / 2);
     }
+
+    @include mobile {
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+
+        .logo-wrapper__legal-notice {
+            order: 4;
+        }
+    }
+}
+
+.logo-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
 
     &__logo {
         width: 100%;
@@ -40,18 +50,13 @@
             }
         }
     }
-
-    @include mobile {
-        flex-direction: column;
-        gap: 24px;
-
-        &__logo {
-            margin-bottom: 32px;
-        }
-    }
 }
 
 .copyright {
     font-size: calcClamp(20, 24);
     text-align: center;
+}
+
+app-social-links {
+    gap: calcClamp(32, 42, 1024, 769);
 }

@@ -2,7 +2,8 @@
     "header": {
         "about": "About",
         "skills": "Skills",
-        "portfolio": "Portfolio"
+        "portfolio": "Portfolio",
+        "contact": "Contact"
     },
 
     "hero": {

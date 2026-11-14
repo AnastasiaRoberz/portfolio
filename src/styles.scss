@@ -47,17 +47,6 @@ svg {
     width: 100%;
 
     &::-webkit-scrollbar {
-        background: transparent;
-        width: 4px;
-    }
-
-    &::-webkit-scrollbar-thumb {
-        border-radius: 999px;
-        background-clip: content-box;
-        background-color: $secondary-light;
-
-        &:hover {
-            background-color: $secondary;
-        }
+        display: none;
     }
 }
