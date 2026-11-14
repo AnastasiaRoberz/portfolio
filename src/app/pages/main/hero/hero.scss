@@ -86,3 +86,8 @@
         }
     }
 }
+
+app-social-links {
+    @include line(left, $primary);
+    margin-left: 42px;
+}
