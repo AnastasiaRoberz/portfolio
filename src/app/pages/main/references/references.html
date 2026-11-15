@@ -13,12 +13,18 @@
             </div>
             <div class="reference-card__photo">
                 <div class="photo-mask">
-                    <img
-                        src="./assets/pngs/references/{{ ref.img }}"
-                        alt=""
-                        [style.object-position]="ref.position"
-                        [style.scale]="ref.scale"
-                    />
+                    @if (ref.img) {
+                        <img
+                            src="./assets/pngs/references/{{ ref.img }}"
+                            alt=""
+                            [style.object-position]="ref.position"
+                            [style.scale]="ref.scale"
+                        />
+                    } @else {
+                        <svg class="ref-fallback-icon">
+                            <use href="./assets/icons/icons.svg#icon-person"></use>
+                        </svg>
+                    }
                 </div>
             </div>
         </div>
