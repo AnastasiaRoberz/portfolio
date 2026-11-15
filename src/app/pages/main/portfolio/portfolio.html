@@ -4,8 +4,10 @@
 
 <div class="projects-wrapper">
     @for (project of projects; track $index) {
-        <div class="project" [class.reversed]="$odd && responsive.isDesktop()">
-            <img class="img-portfolio" src="assets/pngs/portfolio/{{ project.imgSrc }}" alt="" />
+        <div class="project" [class.reversed]="$odd && !responsive.isMobile()">
+            <div class="demo">
+                <img src="./assets/pngs/laptop.png" alt="" />
+            </div>
             <div class="project-infos">
                 <p class="highlight">{{ project.name }}</p>
                 <p class="technologies">{{ project.technologies.join(' | ') }}</p>

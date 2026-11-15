@@ -27,8 +27,6 @@ h2 {
 
 .project {
     display: flex;
-    justify-content: center;
-    align-items: center;
     gap: 35px;
     width: 100%;
 
@@ -50,9 +48,14 @@ h2 {
     }
 }
 
-.img-portfolio {
-    width: 620px;
-    height: 339px;
+.demo {
+    @include flex-center;
+    flex: 1;
+    flex-shrink: 1;
+
+    img {
+        width: 90%;
+    }
 
     @include mobile {
         width: 100%;
@@ -66,6 +69,7 @@ h2 {
     justify-content: center;
     align-items: flex-start;
     gap: 15px;
+    flex: 1;
 
     @include mobile {
         align-items: center;
@@ -80,7 +84,7 @@ h2 {
 .project-btns {
     display: flex;
     align-items: center;
-    gap: clamp(1.875rem, calc(0.875rem + 5vw), 5.375rem);
+    gap: calcClamp(48, 88);
     margin-top: 20px;
 }
 

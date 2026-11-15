@@ -23,7 +23,7 @@ export class Portfolio {
         },
         {
             name: 'Join',
-            technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Firebase'],
+            technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Supabase'],
             description: 'portfolio.projects.join',
             imgSrc: 'join.png',
             urlGit: 'https://github.com/AnastasiaRoberz/join',
