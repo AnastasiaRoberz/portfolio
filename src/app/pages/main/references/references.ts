@@ -15,6 +15,18 @@ export class References {
 
     references: Reference[] = [
         {
+            name: 'Anika Mayer',
+            role: 'references.anika.role',
+            text: 'references.anika.text',
+            img: 'anika.png',
+            scale: 1.2,
+        },
+        {
+            name: 'Hermann Ejrich',
+            role: 'references.hermann.role',
+            text: 'references.hermann.text',
+        },
+        {
             name: 'Max & Moritz Roberz',
             role: 'references.kids.role',
             text: 'references.kids.text',

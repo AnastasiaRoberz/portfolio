@@ -50,6 +50,14 @@
     },
 
     "references": {
+        "hermann": {
+            "role": "Team Member (Join)",
+            "text": "Working with Anastasia on Join showed me what real ownership looks like. She carried a large part of the project, thought about the structure as a whole and kept improving the code until the very end. Her drive and consistency set the pace for the whole team."
+        },
+        "anika": {
+            "role": "Team Member (Join)",
+            "text": "Anastasia was a reliable constant throughout the project – proactive, motivated, and always looking for ways to improve. With a strong grasp of Angular and frontend best practices, she delivered clean, well-structured code and was remarkably fast at resolving complex issues. Her drive to continuously refactor kept the codebase healthy. She was an absolute pleasure to work with, and I’d collaborate with her again without hesitation."
+        },
         "roberz": {
             "role": "The lesser half",
             "text": "You can trust Ana with any project, as long as you don't ask if it's running. If you ask whether it looks good, you'll get a twenty-minute, enthusiastic answer. On the plus side, she reliably solves problems—especially the ones nobody asked her to."

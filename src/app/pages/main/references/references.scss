@@ -6,10 +6,29 @@
     gap: clamp(32px, calc(30.857px + 0.357vw), 36px);
 }
 
+.reference-slider {
+    display: grid;
+    grid-template-areas: 'slide';
+    width: 100%;
+}
+
 .reference-card {
+    grid-area: slide;
     @include flex-center;
     gap: clamp(24px, calc(17.143px + 2.143vw), 48px);
     margin-left: 68px;
+    height: 100%;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+
+    &.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
 
     &__content {
         flex: 1;
@@ -21,8 +40,8 @@
         flex-direction: column;
         justify-content: space-between;
         align-items: flex-start;
-        gap: 16px;
-        height: 272px;
+        gap: 24px;
+        height: 100%;
 
         @include mobile {
             height: auto;
@@ -66,6 +85,7 @@
         }
 
         @include mobile {
+            width: auto;
             flex-direction: column;
             align-items: flex-start;
             gap: 8px;

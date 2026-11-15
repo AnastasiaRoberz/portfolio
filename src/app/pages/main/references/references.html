@@ -1,27 +1,29 @@
-@for (ref of [references[currentId]]; track ref.name) {
-    <div class="reference-card fade-in">
-        <div class="reference-card__content">
-            <svg class="reference-card__icon-quote">
-                <use href="assets/icons/icons.svg#icon-quote"></use>
-            </svg>
+<div class="reference-slider">
+    @for (ref of references; track ref.name; let i = $index) {
+        <div class="reference-card" [class.active]="currentId === i">
+            <div class="reference-card__content">
+                <svg class="reference-card__icon-quote">
+                    <use href="assets/icons/icons.svg#icon-quote"></use>
+                </svg>
 
-            <p class="reference-card__text">{{ ref.text | translate }}</p>
-            <div class="reference-card__name-row">
-                <p class="reference-card__name">{{ ref.name }} - {{ ref.role | translate }}</p>
+                <p class="reference-card__text">{{ ref.text | translate }}</p>
+                <div class="reference-card__name-row">
+                    <p class="reference-card__name">{{ ref.name }} - {{ ref.role | translate }}</p>
+                </div>
+            </div>
+            <div class="reference-card__photo">
+                <div class="photo-mask">
+                    <img
+                        src="./assets/pngs/references/{{ ref.img }}"
+                        alt=""
+                        [style.object-position]="ref.position"
+                        [style.scale]="ref.scale"
+                    />
+                </div>
             </div>
         </div>
-        <div class="reference-card__photo">
-            <div class="photo-mask">
-                <img
-                    src="./assets/pngs/references/{{ ref.img }}"
-                    alt=""
-                    [style.object-position]="ref.position"
-                    [style.scale]="ref.scale"
-                />
-            </div>
-        </div>
-    </div>
-}
+    }
+</div>
 
 <div class="ref-control">
     <button class="btn btn--arrow" (click)="prev()" [disabled]="currentId == 0">

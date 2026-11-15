@@ -50,6 +50,14 @@
     },
 
     "references": {
+        "hermann": {
+            "role": "Teamkollege (Join)",
+            "text": "Die Zusammenarbeit mit Anastasia an Join hat mir gezeigt, was echte Eigenverantwortung bedeutet. Sie hat einen großen Teil des Projekts getragen, die Architektur als Ganzes im Blick behalten und den Code bis zum Schluss kontinuierlich verbessert. Ihr Antrieb und ihre Verlässlichkeit haben das Tempo für das gesamte Team vorgegeben."
+        },
+        "anika": {
+            "role": "Teamkollegin (Join)",
+            "text": "Anastasia war während des gesamten Projekts eine verlässliche Konstante – proaktiv, motiviert und immer darauf bedacht, Dinge zu verbessern. Mit ihrem fundierten Verständnis für Angular und Frontend-Best-Practices lieferte sie sauberen, gut strukturierten Code und löste komplexe Probleme bemerkenswert schnell. Ihr Anspruch, den Code fortlaufend zu refaktorisieren, hielt die Codebasis nachhaltig gesund. Die Zusammenarbeit mit ihr war eine absolute Bereicherung, und ich würde jederzeit ohne zu zögern wieder mit ihr zusammenarbeiten."
+        },
         "roberz": {
             "role": "Schlechtere Hälfte",
             "text": "Man kann Ana jedes Projekt anvertrauen, solange man nicht fragt, ob es läuft. Fragt man, ob es schön aussieht, bekommt man eine zwanzigminütige, begeisterte Antwort. Dafür löst sie Probleme zuverlässig, und zwar bevorzugt die, die man ihr gar nicht gestellt hat."
