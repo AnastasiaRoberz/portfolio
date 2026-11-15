@@ -21,7 +21,7 @@
 }
 
 @mixin tablet($width: $bp-tablet) {
-    @include responsive($width, width, max) {
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
         @content;
     }
 }
