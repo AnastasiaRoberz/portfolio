@@ -88,6 +88,10 @@
 }
 
 app-social-links {
-    @include line(left, $primary);
+    @include line(left, $primary, 42px);
     margin-left: 42px;
+
+    @include mobile {
+        margin: 0;
+    }
 }
