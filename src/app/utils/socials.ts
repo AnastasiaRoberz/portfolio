@@ -15,7 +15,7 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
         tooltip: 'Contact me!',
     },
     {
-        url: 'https://...',
+        url: 'https://www.linkedin.com/in/anastasiaroberz/',
         icon: 'icon-linkedin',
         tooltip: 'Check my LinkedIn profile.',
     },
