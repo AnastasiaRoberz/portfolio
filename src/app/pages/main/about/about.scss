@@ -72,36 +72,83 @@
 
 .photo-wrapper {
     grid-area: photo;
+    anchor-name: --photo;
     @include flex-center;
     flex: 1 1 0;
     min-width: 0;
+    width: fit-content;
+    justify-self: center;
     position: relative;
+    max-width: 600px;
+    max-height: 650px;
+    aspect-ratio: 179 / 280;
 
     .photo {
-        max-width: 600px;
-        max-height: 650px;
-        aspect-ratio: 179 / 280;
+        width: 100%;
+        display: block;
+        // max-width: 600px;
+        // max-height: 650px;
+        // aspect-ratio: 179 / 280;
         z-index: 2;
     }
 
-    .elbow {
-        position: absolute;
-        top: 0;
-        left: 0;
-        z-index: 4;
-        width: 100%;
-        height: auto;
-    }
+    // .elbow {
+    //     position: absolute;
+    //     top: 0;
+    //     left: 0;
+    //     z-index: 4;
+    //     width: 100%;
+    //     height: auto;
+    // }
 
-    .wave {
-        width: clamp(920px, calc(771.429px + 46.429vw), 1440px);
-        height: auto;
+    .shadow {
         position: absolute;
-        top: 75%;
 
-        // bottom: calcClamp(-450, -200);
-        right: clamp(-100px, 8.93vw - 128.57px, 0px);
-        transform: translateX(clamp(24px, 2.286px + 6.786vw, 100px));
-        z-index: 3;
+        &.green {
+            height: 100%;
+            width: auto;
+            top: 0;
+            right: -50%;
+        }
+
+        &.purple {
+            height: 100%;
+            width: auto;
+            top: 10%;
+            left: -35%;
+        }
     }
+}
+
+.wave {
+    // position: absolute;
+    // position-anchor: --photo;
+    // width: 100%;
+    // height: auto;
+    // // height: clamp(600px, 45vh, 900px);
+    // // object-fit: cover;
+    // // object-position: top;
+    // top: anchor(72%);
+    // left: 50%;
+    // transform: translateX(-50%);
+    // pointer-events: none;
+    // z-index: 3;
+
+    position: absolute;
+    position-anchor: --photo;
+    top: anchor(72%);
+    // 1. Volle Bildschirmbreite:
+    width: 100vw;
+    left: 50%;
+    transform: translateX(-50%);
+    // 2. Feste Höhe des Wellenbereichs:
+    // height: clamp(350px, 45vh, 600px);
+    // 3. Verhindert, dass die Welle auf großen Bildschirmen gedehnt wird:
+    // Der Bogen behält immer seine Originalgröße aus Figma!
+    object-fit: cover;
+
+    // 4. Pinnt den Bogen genau an die Spalte des Fotos (ca. 70-75% von links):
+    object-position: 72% top;
+    pointer-events: none;
+    z-index: 3;
 }
