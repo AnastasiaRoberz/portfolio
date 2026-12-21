@@ -18,6 +18,7 @@
     gap: clamp(24px, calc(17.143px + 2.143vw), 48px);
     margin-left: 68px;
     height: 100%;
+    position: relative;
 
     opacity: 0;
     visibility: hidden;
