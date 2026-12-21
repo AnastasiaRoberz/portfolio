@@ -57,6 +57,7 @@ form {
 
     &__checkbox {
         @include flex-center;
+        position: relative;
         width: 24px;
         height: 24px;
         background-color: transparent;

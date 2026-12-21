@@ -1,6 +1,7 @@
 @use '../../../../../public/assets/styles/' as *;
 
 :host {
+    position: relative;
     width: 100%;
     max-width: $max-width;
     padding-block: calcClampMin((60, 80), (32, 80, 800, 350));
