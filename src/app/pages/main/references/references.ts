@@ -22,28 +22,15 @@ export class References {
             scale: 1.2,
         },
         {
+            name: 'Wanja Müller',
+            role: 'references.wanja.role',
+            text: 'references.wanja.text',
+            img: 'wanja.jpg',
+        },
+        {
             name: 'Hermann Ejrich',
             role: 'references.hermann.role',
             text: 'references.hermann.text',
-        },
-        {
-            name: 'Max & Moritz Roberz',
-            role: 'references.kids.role',
-            text: 'references.kids.text',
-            img: 'reference2.jpeg',
-        },
-        {
-            name: 'P.Roberz',
-            role: 'references.roberz.role',
-            text: 'references.roberz.text',
-            img: 'reference1.jpeg',
-            scale: 1.2,
-        },
-        {
-            name: 'Dr. Byte McReason',
-            role: 'references.ai.role',
-            text: 'references.ai.text',
-            img: 'reference3.jpg',
         },
     ];
 
