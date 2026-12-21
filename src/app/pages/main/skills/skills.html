@@ -1,7 +1,7 @@
-<!-- @if (!responsive.isDesktop()) {
+@if (responsive.isMobile()) {
     <h2>{{ 'skills.title' | translate }}</h2>
     <p class="description">{{ 'skills.description' | translate }}</p>
-} -->
+}
 
 <div class="skills-wrapper">
     @for (skill of skills; track skill) {
@@ -37,9 +37,11 @@
 </div>
 
 <div class="skills-text">
-    <h2>{{ 'skills.title' | translate }}</h2>
+    @if (!responsive.isMobile()) {
+        <h2>{{ 'skills.title' | translate }}</h2>
 
-    <p class="description">{{ 'skills.description' | translate }}</p>
+        <p class="description">{{ 'skills.description' | translate }}</p>
+    }
 
     <div class="another-skill">
         <h3>
