@@ -50,6 +50,10 @@
     },
 
     "references": {
+        "wanja": {
+            "role": "Teamkollege (Join)",
+            "text": "Working with Anastasia was a great experience. Her strong coding skills, ability to understand and solve complex technical challenges, and seemingly endless energy really stood out. I personally learned a lot from her, especially when it came to structuring projects, organizing code, and finding efficient solutions. Her dedication and technical expertise made her an incredibly valuable member of our team."
+        },
         "hermann": {
             "role": "Teamkollege (Join)",
             "text": "Die Zusammenarbeit mit Anastasia an Join hat mir gezeigt, was echte Eigenverantwortung bedeutet. Sie hat einen großen Teil des Projekts getragen, die Architektur als Ganzes im Blick behalten und den Code bis zum Schluss kontinuierlich verbessert. Ihr Antrieb und ihre Verlässlichkeit haben das Tempo für das gesamte Team vorgegeben."
@@ -57,18 +61,6 @@
         "anika": {
             "role": "Teamkollegin (Join)",
             "text": "Anastasia war während des gesamten Projekts eine verlässliche Konstante – proaktiv, motiviert und immer darauf bedacht, Dinge zu verbessern. Mit ihrem fundierten Verständnis für Angular und Frontend-Best-Practices lieferte sie sauberen, gut strukturierten Code und löste komplexe Probleme bemerkenswert schnell. Ihr Anspruch, den Code fortlaufend zu refaktorisieren, hielt die Codebasis nachhaltig gesund. Die Zusammenarbeit mit ihr war eine absolute Bereicherung, und ich würde jederzeit ohne zu zögern wieder mit ihr zusammenarbeiten."
-        },
-        "roberz": {
-            "role": "Schlechtere Hälfte",
-            "text": "Man kann Ana jedes Projekt anvertrauen, solange man nicht fragt, ob es läuft. Fragt man, ob es schön aussieht, bekommt man eine zwanzigminütige, begeisterte Antwort. Dafür löst sie Probleme zuverlässig, und zwar bevorzugt die, die man ihr gar nicht gestellt hat."
-        },
-        "kids": {
-            "role": "Die kleinen Kreativdirektoren",
-            "text": "Mamas Bildschirm leuchtet ganz bunt, aber es passiert nichts. Turbo cool! Aber das Hühnchenspiel war das Turbo Coolste. Und jetzt Spielplatz?"
-        },
-        "ai": {
-            "role": "Leitung für gepflegtes Überdenken",
-            "text": "Mit Ana zu arbeiten bedeutet: Aus einer guten Idee wird schnell ein noch besseres Ergebnis. Sie denkt kreativ, findet Lösungen, auf die man selbst nicht gekommen wäre, und verliert sich dabei höchstens gelegentlich in einem kleinen Detail, das am Ende natürlich trotzdem wichtig war."
         }
     },
 

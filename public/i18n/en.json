@@ -50,6 +50,10 @@
     },
 
     "references": {
+        "wanja": {
+            "role": "Team Member (Join)",
+            "text": "Working with Anastasia was a great experience. Her strong coding skills, ability to understand and solve complex technical challenges, and seemingly endless energy really stood out. I personally learned a lot from her, especially when it came to structuring projects, organizing code, and finding efficient solutions. Her dedication and technical expertise made her an incredibly valuable member of our team."
+        },
         "hermann": {
             "role": "Team Member (Join)",
             "text": "Working with Anastasia on Join showed me what real ownership looks like. She carried a large part of the project, thought about the structure as a whole and kept improving the code until the very end. Her drive and consistency set the pace for the whole team."
@@ -57,18 +61,6 @@
         "anika": {
             "role": "Team Member (Join)",
             "text": "Anastasia was a reliable constant throughout the project – proactive, motivated, and always looking for ways to improve. With a strong grasp of Angular and frontend best practices, she delivered clean, well-structured code and was remarkably fast at resolving complex issues. Her drive to continuously refactor kept the codebase healthy. She was an absolute pleasure to work with, and I’d collaborate with her again without hesitation."
-        },
-        "roberz": {
-            "role": "The lesser half",
-            "text": "You can trust Ana with any project, as long as you don't ask if it's running. If you ask whether it looks good, you'll get a twenty-minute, enthusiastic answer. On the plus side, she reliably solves problems—especially the ones nobody asked her to."
-        },
-        "kids": {
-            "role": "Tiny Creative Directors",
-            "text": "Mom's screen is glowing all colorful, but nothing is happening. Turbo cool! But the chicken game was the Turbo Coolest. And now: playground?"
-        },
-        "ai": {
-            "role": "Chief Overthinking Officer",
-            "text": "Working with Ana means turning a good idea into an even better result. She thinks creatively, finds solutions you wouldn't have thought of yourself, and only occasionally gets lost in a tiny detail that, naturally, turned out to be important after all."
         }
     },
 
